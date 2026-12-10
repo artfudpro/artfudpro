@@ -1,0 +1,119 @@
+# Hi, I'm Sponge 👋
+
+**Frontend-focused Full-Stack Developer & Creative Technologist**
+
+I build fast, clean, and delightful products for web, mobile, and beyond — from UI to backend, from design to deployment.
+
+> Currently open to interesting projects, collaborations, and freelance work.
+
+---
+
+## 🚀 What I Do
+
+- **Frontend:** Modern, responsive, and accessible interfaces
+- **Backend:** APIs, databases, and scalable services
+- **Mobile:** Native and cross-platform apps
+- **Design:** UI/UX, branding, and visual storytelling
+- **Web3 & Systems:** Smart contracts and high-performance code
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vue.js&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white)
+![SolidJS](https://img.shields.io/badge/SolidJS-2C4F7C?logo=solid&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![Elm](https://img.shields.io/badge/Elm-1293D8?logo=elm&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![Deno](https://img.shields.io/badge/Deno-000000?logo=deno&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?logo=ruby-on-rails&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![Scala](https://img.shields.io/badge/Scala-DC322F?logo=scala&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-5D4F85?logo=haskell&logoColor=white)
+![Erlang](https://img.shields.io/badge/Erlang-A90533?logo=erlang&logoColor=white)
+![Elixir](https://img.shields.io/badge/Elixir-4B275F?logo=elixir&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?logo=dotnet&logoColor=white)
+![Perl](https://img.shields.io/badge/Perl-39457E?logo=perl&logoColor=white)
+
+### Mobile
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?logo=react&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white)
+
+### Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+
+### Blockchain & Systems
+![Solidity](https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=white)
+![Move](https://img.shields.io/badge/Move-000000?logo=move&logoColor=white)
+
+### Design & Creative
+`UI/UX Design` · `Graphic Design` · `Illustration` · `Game Design` · `Presentation Design` · `Photography` · `Video` · `Video Editing`
+
+### Content, Community & Business
+`Research` · `Writing` · `Social Media` · `Community Manager` · `Business Development`
+
+---
+
+## 📌 Featured Projects
+
+### 1. frontend-playground
+Satu aplikasi yang sama, dibangun ulang di React, Vue, Svelte, SolidJS, dan Angular — dengan TypeScript + Redux.
+> Perbandingan nyata antar framework frontend modern.
+
+### 2. fullstack-starter-kit
+Template siap pakai untuk project baru:
+- Laravel + MySQL
+- Django + PostgreSQL
+- Node.js + MongoDB
+
+### 3. mobile-starter
+Starter & perbandingan mobile: Flutter, React Native, Kotlin (Android), dan Swift (iOS).
+
+### 4. web3-playground
+Smart contract dan eksperimen blockchain dengan Solidity, Move, dan Rust.
+
+### 5. design-system
+Design system, komponen UI/UX, dan aset visual — Graphic Design, Illustration, dan Presentation Design.
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=artfudpro&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=artfudpro&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Let's Connect
+
+Punya ide project, butuh kolaborasi, atau mau diskusi soal frontend / full-stack / mobile / desain?
+
+Buka **Issues** di salah satu repo di atas, atau hubungi saya lewat profil GitHub ini.
+
+---
+
+*Dibuat dengan fokus pada kualitas, bukan kuantitas — setiap repo di atas dibuat untuk dipakai, dipelajari, dan dikembangkan.*
