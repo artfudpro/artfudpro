@@ -80,23 +80,23 @@ I build fast, clean, and delightful products for web, mobile, and beyond — fro
 
 ## 📌 Featured Projects
 
-### 1. frontend-playground
+### 1. [frontend-playground](https://github.com/artfudpro/frontend-playground)
 Satu aplikasi yang sama, dibangun ulang di React, Vue, Svelte, SolidJS, dan Angular — dengan TypeScript + Redux.
 > Perbandingan nyata antar framework frontend modern.
 
-### 2. fullstack-starter-kit
+### 2. [fullstack-starter-kit](https://github.com/artfudpro/fullstack-starter-kit)
 Template siap pakai untuk project baru:
 - Laravel + MySQL
 - Django + PostgreSQL
 - Node.js + MongoDB
 
-### 3. mobile-starter
+### 3. [mobile-starter](https://github.com/artfudpro/mobile-starter)
 Starter & perbandingan mobile: Flutter, React Native, Kotlin (Android), dan Swift (iOS).
 
-### 4. web3-playground
+### 4. [web3-playground](https://github.com/artfudpro/web3-playground)
 Smart contract dan eksperimen blockchain dengan Solidity, Move, dan Rust.
 
-### 5. design-system
+### 5. [design-system](https://github.com/artfudpro/design-system)
 Design system, komponen UI/UX, dan aset visual — Graphic Design, Illustration, dan Presentation Design.
 
 ---
