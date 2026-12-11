@@ -101,6 +101,35 @@ Design system, komponen UI/UX, dan aset visual — Graphic Design, Illustration,
 
 ---
 
+## 🛠️ Tools & Scripts — Bantu Sehari-hari
+
+Skrip kecil yang langsung menyelesaikan masalah nyata. Semuanya sudah diuji jalan sebelum diterbitkan.
+
+### Skrip otomatis
+1. **[auto-backup](https://github.com/artfudpro/auto-backup)** — Backup folder penting otomatis terjadwal ke arsip `.tar.gz`, dengan rotasi supaya disk tidak penuh. Restore teruji identik dengan aslinya.
+2. **[file-organizer](https://github.com/artfudpro/file-organizer)** — Sekali jalan, folder Downloads yang berantakan langsung rapi per jenis file. Ada undo, jadi aman dicoba.
+3. **[price-tracker](https://github.com/artfudpro/price-tracker)** — Pantau harga barang di toko online, catat riwayatnya, dan beri notif (opsional via Telegram) kalau harganya turun ke target.
+4. **[uptime-monitor](https://github.com/artfudpro/uptime-monitor)** — Cek website/blog kamu down atau tidak, catat hasilnya, dan kirim alert (opsional via Telegram) saat down maupun saat kembali up.
+5. **[duplicate-finder](https://github.com/artfudpro/duplicate-finder)** — Cari file foto/dokumen yang dobel berdasarkan isi, supaya storage bisa dihemat.
+
+### Kode rahasia
+6. **[secret-vault](https://github.com/artfudpro/secret-vault)** — Enkripsi file pakai password (AES-GCM), generator password kuat, plus kode TOTP (2FA) — tiga urusan rahasia sehari-hari dalam satu CLI.
+7. **[cipher-playground](https://github.com/artfudpro/cipher-playground)** — Belajar enkripsi sambil praktek: Caesar, Vigenère, AES, sampai steganografi (sembunyikan pesan rahasia di dalam gambar).
+
+### Bantu sehari-hari
+8. **[image-compressor](https://github.com/artfudpro/image-compressor)** — Kompres dan resize foto massal (JPEG/PNG, konversi WebP opsional) biar enteng buat upload. File asli tidak diubah.
+9. **[cv-builder](https://github.com/artfudpro/cv-builder)** — Tulis CV sekali di file YAML/JSON, langsung jadi halaman HTML dan PDF rapi. Ubah datanya, jalankan lagi, keduanya ikut berubah.
+10. **[dev-setup](https://github.com/artfudpro/dev-setup)** — Satu perintah untuk setup laptop baru: install aplikasi dan terapkan pengaturan di macOS, Linux, dan Windows.
+
+### Batasan verifikasi
+- price-tracker belum dicoba ke situs live (pengujian memakai server lokal).
+- Notifikasi Telegram (price-tracker, uptime-monitor) belum dicoba pakai bot sungguhan.
+- dev-setup belum dijalankan di macOS/Windows asli (lolos cek sintaks + dry-run).
+- secret-vault dan cipher-playground belum diaudit keamanannya.
+- Tampilan PDF cv-builder sudah teruji isinya, tapi tampilannya belum dilihat langsung.
+
+---
+
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=artfudpro&show_icons=true&theme=tokyonight)
