@@ -122,6 +122,7 @@ Skrip kecil yang langsung menyelesaikan masalah nyata. Semuanya sudah diuji jala
 10. **[dev-setup](https://github.com/artfudpro/dev-setup)** — Satu perintah untuk setup laptop baru: install aplikasi dan terapkan pengaturan di macOS, Linux, dan Windows.
 11. **[expense-tracker](https://github.com/artfudpro/expense-tracker)** — Catat pemasukan dan pengeluaran dari terminal, lihat laporan per kategori dan per bulan, pasang budget, impor/ekspor CSV. Tanpa install apa-apa, Python standar saja.
 12. **[android-toolkit](https://github.com/artfudpro/android-toolkit)** — CLI Python buat HP Android sendiri via ADB: info perangkat, backup foto/file incremental, screenshot, rekam layar, install APK, sampai mirror layar pakai scrcpy.
+13. **[btc-puzzle-farm](https://github.com/artfudpro/btc-puzzle-farm)** — Toolkit + [dashboard](https://artfudpro.github.io/btc-puzzle-farm/) buat ikut farming Bitcoin puzzle (#71, 7,1 BTC) pakai GPU sendiri: pembagi chunk range, kalkulator peluang jujur, dan panduan klaim aman. Tanpa telemetri — kunci yang kamu temukan milikmu.
 
 ### Batasan verifikasi
 - price-tracker belum dicoba ke situs live (pengujian memakai server lokal).
@@ -130,6 +131,7 @@ Skrip kecil yang langsung menyelesaikan masalah nyata. Semuanya sudah diuji jala
 - secret-vault dan cipher-playground belum diaudit keamanannya.
 - Tampilan PDF cv-builder sudah teruji isinya, tapi tampilannya belum dilihat langsung.
 - android-toolkit teruji dengan ADB simulasi di test suite, belum dicoba ke HP fisik.
+- btc-puzzle-farm teruji logikanya (15 test), perintah engine GPU-nya belum dijalankan di hardware fisik.
 
 ---
 
