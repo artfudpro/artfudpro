@@ -125,6 +125,9 @@ Skrip kecil yang langsung menyelesaikan masalah nyata. Semuanya sudah diuji jala
 13. **[btc-puzzle-farm](https://github.com/artfudpro/btc-puzzle-farm)** — Toolkit + [dashboard](https://artfudpro.github.io/btc-puzzle-farm/) buat ikut farming Bitcoin puzzle (#71, 7,1 BTC) pakai GPU sendiri: pembagi chunk range, kalkulator peluang jujur, dan panduan klaim aman. Tanpa telemetri — kunci yang kamu temukan milikmu.
 14. **[ugc-generator](https://github.com/artfudpro/ugc-generator)** — Auto konten UGC dari link produk: sekali generate langsung mix banyak varian (flat-lay, hand-held, mirror, lifestyle × tempat × view pakaian) lengkap hook, hashtag, dan CTA.
 15. **[webshell-detector](https://github.com/artfudpro/webshell-detector)** — Deteksi webshell/backdoor yang ditanam di hosting yang kebobolan: scan heuristik dengan skor + penjelasan sinyal, baseline hash buat deteksi file baru, dan quarantine. Jalan di Termux, Linux, sampai Windows, Python standar saja.
+16. **[log-analyzer](https://github.com/artfudpro/log-analyzer)** — Analisis access log Apache/Nginx: deteksi request ke shell, brute-force login, scanner, probe SQLi/XSS, lengkap laporan HTML.
+17. **[wp-hardener](https://github.com/artfudpro/wp-hardener)** — Audit + hardening WordPress yang aman: blokir PHP di uploads, matikan file editor, cek wp-config, selalu backup dulu sebelum mengubah.
+18. **[ssl-uptime-monitor](https://github.com/artfudpro/ssl-uptime-monitor)** — Pantau uptime + sisa masa sertifikat SSL banyak situs sekaligus, alert Telegram/webhook kalau down atau sertifikat mau habis.
 
 ### Batasan verifikasi
 - price-tracker belum dicoba ke situs live (pengujian memakai server lokal).
